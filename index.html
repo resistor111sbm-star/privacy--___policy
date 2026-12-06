@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B1120">
+    <meta name="description" content="Read the DueVault Privacy Policy to understand how your financial records, personal information, and app permissions are handled.">
+    <title>DueVault — Privacy Policy</title>
+
+    <style>
+        :root {
+            color-scheme: dark;
+
+            --bg: #0B1120;
+            --surface: #111B2D;
+            --card: #151F32;
+            --border: #263554;
+            --text: #F8FAFC;
+            --muted: #94A3B8;
+            --amber: #F59E0B;
+            --amber-soft: rgba(245, 158, 11, 0.12);
+            --green: #10B981;
+            --green-soft: rgba(16, 185, 129, 0.12);
+            --blue: #60A5FA;
+            --shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+            --header-bg: rgba(11, 17, 32, 0.85);
+        }
+
+        [data-theme="light"] {
+            color-scheme: light;
+
+            --bg: #F4F7FB;
+            --surface: #FFFFFF;
+            --card: #FFFFFF;
+            --border: #E2E8F0;
+            --text: #172033;
+            --muted: #64748B;
+            --amber: #B77908;
+            --amber-soft: rgba(245, 158, 11, 0.12);
+            --green: #059669;
+            --green-soft: rgba(16, 185, 129, 0.10);
+            --blue: #2563EB;
+            --shadow: 0 15px 40px rgba(15, 23, 42, 0.06);
+            --header-bg: rgba(244, 247, 251, 0.88);
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 105px;
+        }
+
+        body {
+            margin: 0;
+            background:
+                radial-gradient(
+                    circle at 85% 4%,
+                    rgba(245, 158, 11, 0.07),
+                    transparent 27rem
+                ),
+                var(--bg);
+            color: var(--text);
+            font-family:
+                Inter,
+                -apple-system,
+                BlinkMacSystemFont,
+                "Segoe UI",
+                Roboto,
+                Helvetica,
+                Arial,
+                sans-serif;
+            font-size: 15px;
+            line-height: 1.75;
+            transition: background-color 0.25s ease, color 0.25s ease;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: var(--amber);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            width: 100%;
+            background: var(--header-bg);
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .topbar-inner {
+            max-width: 1120px;
+            min-height: 70px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            min-width: 0;
+        }
+
+        .brand-icon {
+            width: 38px;
+            height: 38px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: linear-gradient(145deg, #FBBF24, #D97706);
+            color: #0B1120;
+            box-shadow: 0 5px 18px rgba(245, 158, 11, 0.2);
+        }
+
+        .brand-icon svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        .brand-name {
+            font-weight: 800;
+            font-size: 17px;
+            letter-spacing: -0.5px;
+            color: var(--text);
+        }
+
+        .brand-name span {
+            color: var(--amber);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .effective-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 7px 12px;
+            border-radius: 30px;
+            border: 1px solid rgba(16, 185, 129, 0.25);
+            background: var(--green-soft);
+            color: var(--green);
+            font-size: 12px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--green);
+            box-shadow: 0 0 9px rgba(16, 185, 129, 0.55);
+        }
+
+        .theme-toggle {
+            width: 39px;
+            height: 39px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--card);
+            color: var(--text);
+            cursor: pointer;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .theme-toggle:hover {
+            border-color: var(--amber);
+            transform: translateY(-2px);
+        }
+
+        .theme-toggle svg {
+            width: 19px;
+            height: 19px;
+        }
+
+        .container {
+            width: min(100% - 40px, 1120px);
+            margin: 0 auto;
+        }
+
+        .hero {
+            padding: 76px 0 48px;
+            text-align: center;
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 18px;
+            padding: 7px 13px;
+            border-radius: 30px;
+            background: var(--amber-soft);
+            color: var(--amber);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            margin: 0;
+            font-size: clamp(34px, 6vw, 54px);
+            line-height: 1.15;
+            letter-spacing: -2px;
+            font-weight: 850;
+        }
+
+        .hero h1 span {
+            color: var(--amber);
+        }
+
+        .hero-description {
+            max-width: 650px;
+            margin: 20px auto 0;
+            color: var(--muted);
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .hero-meta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .meta-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .meta-item svg {
+            width: 15px;
+            height: 15px;
+            color: var(--amber);
+        }
+
+        .divider {
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: var(--muted);
+            opacity: 0.55;
+        }
+
+        .privacy-highlight {
+            max-width: 850px;
+            margin: 0 auto 38px;
+            padding: 19px 22px;
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            border: 1px solid rgba(16, 185, 129, 0.23);
+            border-radius: 16px;
+            background: var(--green-soft);
+        }
+
+        .privacy-highlight-icon {
+            width: 38px;
+            height: 38px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border-radius: 11px;
+            background: rgba(16, 185, 129, 0.14);
+            color: var(--green);
+        }
+
+        .privacy-highlight-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .privacy-highlight h2 {
+            margin: 0 0 3px;
+            color: var(--green);
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .privacy-highlight p {
+            margin: 0;
+            color: var(--text);
+            font-size: 13px;
+            line-height: 1.65;
+        }
+
+        .content-layout {
+            display: grid;
+            grid-template-columns: 245px minmax(0, 1fr);
+            align-items: start;
+            gap: 28px;
+            padding-bottom: 80px;
+        }
+
+        .sidebar {
+            position: sticky;
+            top: 94px;
+            padding: 21px 15px;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            background: var(--surface);
+            box-shadow: var(--shadow);
+        }
+
+        .sidebar-title {
+            margin: 0 0 14px;
+            padding: 0 10px;
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .sidebar nav {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .sidebar nav a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 9px 10px;
+            border-radius: 9px;
+            color: var(--muted);
+            font-size: 12px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .sidebar nav a:hover {
+            background: var(--amber-soft);
+            color: var(--amber);
+            text-decoration: none;
+        }
+
+        .sidebar nav a span {
+            width: 21px;
+            color: var(--amber);
+            font-size: 10px;
+            font-weight: 800;
+        }
+
+        .policy-content {
+            min-width: 0;
+        }
+
+        .policy-card {
+            margin-bottom: 17px;
+            padding: 28px 30px;
+            border: 1px solid var(--border);
+            border-radius: 17px;
+            background: var(--card);
+            box-shadow: var(--shadow);
+            scroll-margin-top: 95px;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-bottom: 18px;
+        }
+
+        .section-number {
+            width: 39px;
+            height: 39px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(245, 158, 11, 0.2);
+            border-radius: 11px;
+            background: var(--amber-soft);
+            color: var(--amber);
+            font-size: 13px;
+            font-weight: 850;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            color: var(--amber);
+            font-size: 19px;
+            line-height: 1.4;
+            font-weight: 800;
+            letter-spacing: -0.3px;
+        }
+
+        .policy-card p {
+            margin: 0 0 14px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.85;
+        }
+
+        .policy-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-card strong {
+            color: var(--text);
+            font-weight: 700;
+        }
+
+        .info-box {
+            margin-top: 17px;
+            padding: 16px 18px;
+            border-left: 3px solid var(--amber);
+            border-radius: 0 10px 10px 0;
+            background: var(--amber-soft);
+        }
+
+        .info-box p {
+            color: var(--text);
+            font-size: 13px;
+        }
+
+        .permission-list {
+            display: grid;
+            gap: 12px;
+            margin-top: 17px;
+        }
+
+        .permission-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 17px;
+            border: 1px solid var(--border);
+            border-radius: 13px;
+            background: var(--surface);
+        }
+
+        .permission-icon {
+            width: 39px;
+            height: 39px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border-radius: 11px;
+            background: var(--amber-soft);
+            color: var(--amber);
+        }
+
+        .permission-icon svg {
+            width: 19px;
+            height: 19px;
+        }
+
+        .permission-item h3 {
+            margin: 0 0 5px;
+            color: var(--text);
+            font-size: 14px;
+            font-weight: 750;
+        }
+
+        .permission-item p {
+            margin: 0;
+            font-size: 13px;
+        }
+
+        .permission-tag {
+            display: inline-block;
+            margin-top: 7px;
+            padding: 3px 8px;
+            border-radius: 20px;
+            background: var(--green-soft);
+            color: var(--green);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+        }
+
+        .contact-box {
+            margin-top: 18px;
+            padding: 20px;
+            border: 1px solid rgba(245, 158, 11, 0.25);
+            border-radius: 13px;
+            background: var(--amber-soft);
+        }
+
+        .contact-label {
+            margin-bottom: 5px;
+            color: var(--muted);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .contact-email {
+            display: inline-block;
+            font-size: 16px;
+            font-weight: 800;
+            overflow-wrap: anywhere;
+        }
+
+        .footer {
+            border-top: 1px solid var(--border);
+            background: var(--surface);
+        }
+
+        .footer-inner {
+            width: min(100% - 40px, 1120px);
+            margin: 0 auto;
+            padding: 30px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .footer-brand {
+            color: var(--text);
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .footer-brand span {
+            color: var(--amber);
+        }
+
+        .footer-copy {
+            margin: 4px 0 0;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .footer-right {
+            color: var(--muted);
+            font-size: 12px;
+            text-align: right;
+        }
+
+        .footer-right a {
+            color: var(--amber);
+            font-weight: 650;
+        }
+
+        @media (max-width: 780px) {
+            .content-layout {
+                grid-template-columns: 1fr;
+                gap: 17px;
+            }
+
+            .sidebar {
+                position: static;
+                padding: 15px;
+            }
+
+            .sidebar nav {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 5px;
+            }
+
+            .sidebar nav a {
+                padding: 8px;
+                font-size: 11px;
+            }
+
+            .hero {
+                padding-top: 58px;
+            }
+
+            .policy-card {
+                padding: 23px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .topbar-inner {
+                min-height: 62px;
+                padding: 0 15px;
+            }
+
+            .brand-icon {
+                width: 34px;
+                height: 34px;
+            }
+
+            .brand-name {
+                font-size: 14px;
+            }
+
+            .header-actions {
+                gap: 8px;
+            }
+
+            .effective-badge {
+                padding: 6px 8px;
+                font-size: 10px;
+            }
+
+            .theme-toggle {
+                width: 35px;
+                height: 35px;
+            }
+
+            .container {
+                width: min(100% - 28px, 1120px);
+            }
+
+            .hero {
+                padding: 47px 0 34px;
+            }
+
+            .hero h1 {
+                font-size: 37px;
+                letter-spacing: -1.5px;
+            }
+
+            .hero-description {
+                font-size: 14px;
+            }
+
+            .privacy-highlight {
+                padding: 15px;
+                margin-bottom: 26px;
+            }
+
+            .content-layout {
+                padding-bottom: 55px;
+            }
+
+            .sidebar nav {
+                grid-template-columns: 1fr;
+            }
+
+            .policy-card {
+                padding: 19px;
+                border-radius: 14px;
+            }
+
+            .section-heading h2 {
+                font-size: 17px;
+            }
+
+            .policy-card p {
+                font-size: 13px;
+            }
+
+            .permission-item {
+                padding: 13px;
+                gap: 11px;
+            }
+
+            .footer-inner {
+                width: min(100% - 28px, 1120px);
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .footer-right {
+                text-align: left;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="#top" class="brand" aria-label="DueVault home">
+                <div class="brand-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <rect x="5" y="10" width="14" height="11" rx="2.5"
+                              stroke="currentColor" stroke-width="2"/>
+                        <path d="M8 10V7a4 4 0 0 1 8 0v3"
+                              stroke="currentColor" stroke-width="2"
+                              stroke-linecap="round"/>
+                        <circle cx="12" cy="15" r="1.3" fill="currentColor"/>
+                    </svg>
+                </div>
+
+                <div class="brand-name">Due<span>Vault</span></div>
+            </a>
+
+            <div class="header-actions">
+                <div class="effective-badge">
+                    <span class="status-dot"></span>
+                    Effective: December 2026
+                </div>
+
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="themeToggle"
+                    aria-label="Switch to light mode"
+                    aria-pressed="false"
+                    title="Toggle light and dark mode"
+                >
+                    <svg id="themeIcon" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="1.8"
+                         stroke-linecap="round" stroke-linejoin="round"
+                         aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3
+                                 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42
+                                 m11.3-11.3 1.42-1.42"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero container">
+            <div class="hero-eyebrow">
+                <span class="status-dot"></span>
+                Your Privacy Matters
+            </div>
+
+            <h1>Privacy <span>Policy</span></h1>
+
+            <p class="hero-description">
+                Your financial records belong to you. This policy explains how
+                DueVault handles information, protects your privacy, and gives
+                you control over your personal data.
+            </p>
+
+            <div class="hero-meta">
+                <span class="meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="1.8" stroke-linecap="round"
+                         stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="16" rx="2"/>
+                        <path d="M16 3v4M8 3v4M3 10h18"/>
+                    </svg>
+                    Effective Date: December 2026
+                </span>
+
+                <span class="divider"></span>
+
+                <span class="meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="1.8" stroke-linecap="round"
+                         stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+                        <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                    Privacy-focused application
+                </span>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="privacy-highlight">
+                <div class="privacy-highlight-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round"
+                         stroke-linejoin="round" aria-hidden="true">
+                        <rect x="5" y="10" width="14" height="11" rx="2"/>
+                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                        <path d="m9 15 2 2 4-4"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <h2>Offline-first. Privacy by design.</h2>
+                    <p>
+                        DueVault stores your financial ledger records locally
+                        on your device. We do not operate external servers
+                        that collect or store your personal debt and loan records.
+                    </p>
+                </div>
+            </div>
+
+            <div class="content-layout">
+                <aside class="sidebar" aria-label="Privacy policy navigation">
+                    <h2 class="sidebar-title">On this page</h2>
+
+                    <nav>
+                        <a href="#introduction"><span>01</span> Introduction</a>
+                        <a href="#local-storage"><span>02</span> Data & Storage</a>
+                        <a href="#permissions"><span>03</span> App Permissions</a>
+                        <a href="#sharing"><span>04</span> Data Sharing</a>
+                        <a href="#control"><span>05</span> Data & Deletion</a>
+                        <a href="#children"><span>06</span> Children's Privacy</a>
+                        <a href="#changes"><span>07</span> Policy Changes</a>
+                        <a href="#contact"><span>08</span> Contact Us</a>
+                    </nav>
+                </aside>
+
+                <div class="policy-content">
+
+                    <!-- 01. Introduction -->
+                    <section class="policy-card" id="introduction">
+                        <div class="section-heading">
+                            <div class="section-number">01</div>
+                            <h2>Introduction</h2>
+                        </div>
+
+                        <p>
+                            Welcome to <strong>DueVault</strong>. DueVault is an
+                            offline-first personal debt, loan, and due ledger
+                            management application designed to help you keep
+                            track of money you lend, borrow, receive, or owe.
+                        </p>
+
+                        <p>
+                            We understand that financial information is highly
+                            personal. Your privacy is important to us, and
+                            DueVault is designed with a privacy-first approach:
+                            your financial records are stored locally on your
+                            device rather than on servers operated by us.
+                        </p>
+
+                        <p>
+                            This Privacy Policy describes what information
+                            DueVault handles, how app permissions work, and
+                            what choices you have regarding your data.
+                            By using DueVault, you acknowledge the practices
+                            described in this policy.
+                        </p>
+                    </section>
+
+                    <!-- 02. Data Collection and Storage -->
+                    <section class="policy-card" id="local-storage">
+                        <div class="section-heading">
+                            <div class="section-number">02</div>
+                            <h2>Data Collection & Local Storage</h2>
+                        </div>
+
+                        <p>
+                            <strong>DueVault does not collect or transmit your
+                            personal financial records to external servers.</strong>
+                            The app uses an internal database on your Android
+                            device to store information that you enter.
+                        </p>
+
+                        <p>This locally stored information may include:</p>
+
+                        <div class="permission-list">
+                            <div class="permission-item">
+                                <div class="permission-icon">
+                                    <svg viewBox="0 0 24 24" fill="none"
+                                         stroke="currentColor" stroke-width="1.8"
+                                         stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                        <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                        <path d="M3 10h18M8 15h3"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Financial Records</h3>
+                                    <p>
+                                        Debt entries, loan amounts, payments,
+                                        balances, transaction history, and
+                                        money given or received.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="permission-item">
+                                <div class="permission-icon">
+                                    <svg viewBox="0 0 24 24" fill="none"
+                                         stroke="currentColor" stroke-width="1.8"
+                                         stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                        <circle cx="12" cy="8" r="4"/>
+                                        <path d="M4 21a8 8 0 0 1 16 0"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Person Profiles</h3>
+                                    <p>
+                                        Names, phone numbers, and other
+                                        person-related details that you
+                                        choose to enter or import.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="permission-item">
+                                <div class="permission-icon">
+                                    <svg viewBox="0 0 24 24" fill="none"
+                                         stroke="currentColor" stroke-width="1.8"
+                                         stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                        <path d="M8 6h13M8 12h13M8 18h13"/>
+                                        <path d="M3 6h.01M3 12h.01M3 18h.01"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Notes & Due Dates</h3>
+                                    <p>
+                                        Personal notes, payment descriptions,
+                                        reminders, due dates, and other
+                                        ledger-related information.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-box">
+                            <p>
+                                <strong>Important:</strong> Your financial
+                                records remain within the app's local storage.
+                                DueVault does not maintain a cloud database
+                                containing your ledger entries, personal
+                                profiles, or transaction history.
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- 03. Permissions -->
+                    <section class="policy-card" id="permissions">
+                        <div class="section-heading">
+                            <div class="section-number">03</div>
+                            <h2>App Permissions Explained</h2>
+                        </div>
+
+                        <p>
+                            DueVault requests certain Android permissions
+                            only when needed to provide specific app
+                            functionality. You can manage these permissions
+                            through your device settings.
+                        </p>
+
+                        <div class="permission-list">
+
+                            <div class="permission-item">
+                                <div class="permission-icon">
+                                    <svg viewBox="0 0 24 24" fill="none"
+                                         stroke="currentColor" stroke-width="1.8"
+                                         stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                        <circle cx="9" cy="8" r="3"/>
+                                        <path d="M3 20a6 6 0 0 1 12 0"/>
+                                        <path d="M16 11a3 3 0 1 0 0-6"/>
+                                        <path d="M18 14a5 5 0 0 1 3 4.5"/>
+                                    </svg>
+                                </div>
+
+                                <div>
+                                    <h3>Contacts Permission (Optional)</h3>
+                                    <p>
+                                        This permission is used only when you
+                                        choose to import a person's name or
+                                        phone number from your contacts into
+                                        your ledger. Contact information is
+                                        accessed for that purpose on your
+                                        device. Your contact list is never
+                                        uploaded to our servers or shared
+                                        with third parties by DueVault.
+                                    </p>
+                                    <span class="permission-tag">OPTIONAL</span>
+                                </div>
+                            </div>
+
+                            <div class="permission-item">
+                                <div class="permission-icon">
+                                    <svg viewBox="0 0 24 24" fill="none"
+                                         stroke="currentColor" stroke-width="1.8"
+                                         stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                        <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+                                        <path d="M10 21h4"/>
+                                    </svg>
+                                </div>
+
+                                <div>
+                                    <h3>Notifications & Alarms</h3>
+                                    <p>
+                                        These permissions allow DueVault to
+                                        schedule and display local payment
+                                        reminders for upcoming due dates.
+                                        Notifications and reminders are
+                                        generated on your device and do not
+                                        require your financial records to be
+                                        sent to an external reminder server.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="permission-item">
+                                <div class="permission-icon">
+                                    <svg viewBox="0 0 24 24" fill="none"
+                                         stroke="currentColor" stroke-width="1.8"
+                                         stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                        <rect x="4" y="10" width="16" height="11" rx="2"/>
+                                        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                        <circle cx="12" cy="15" r="1.5"/>
+                                    </svg>
+                                </div>
+
+                                <div>
+                                    <h3>Biometric Authentication / App Lock</h3>
+                                    <p>
+                                        If you enable biometric authentication,
+                                        DueVault uses Android's native
+                                        authentication system to verify access
+                                        to the app. Biometric verification is
+                                        handled by the Android operating
+                                        system. DueVault never accesses,
+                                        collects, or stores your fingerprint,
+                                        face scan, or biometric templates.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 04. Data Sharing -->
+                    <section class="policy-card" id="sharing">
+                        <div class="section-heading">
+                            <div class="section-number">04</div>
+                            <h2>Data Sharing & Third-Party Services</h2>
+                        </div>
+
+                        <p>
+                            <strong>We do not sell, rent, trade, or share your
+                            personal financial records with third parties.</strong>
+                            DueVault does not operate an advertising or data
+                            brokerage service.
+                        </p>
+
+                        <p>
+                            Your debt records, loan entries, transaction
+                            history, notes, and locally stored person profiles
+                            are not transmitted by DueVault to external
+                            financial data servers.
+                        </p>
+
+                        <p>
+                            <strong>Google Play Services and Diagnostics:</strong>
+                            DueVault is distributed through Google Play and
+                            follows applicable Google Play policies and
+                            requirements. Google Play services and associated
+                            diagnostic tools may process limited technical
+                            information, such as app version, device details,
+                            operating system information, and crash reports,
+                            to support app distribution, security, stability,
+                            and troubleshooting.
+                        </p>
+
+                        <p>
+                            Such technical diagnostics are separate from your
+                            personal ledger database. They are not intended
+                            to include your debt records, transaction amounts,
+                            personal notes, or contact information. Information
+                            processed by Google is subject to Google's
+                            applicable privacy policies and terms.
+                        </p>
+
+                        <p>
+                            When you manually export or share a receipt,
+                            report, or other information using Android's
+                            sharing features, the information is sent to the
+                            destination you select. That destination's own
+                            privacy practices apply.
+                        </p>
+                    </section>
+
+                    <!-- 05. Data Control and Deletion -->
+                    <section class="policy-card" id="control">
+                        <div class="section-heading">
+                            <div class="section-number">05</div>
+                            <h2>Data Backup, Control & Deletion</h2>
+                        </div>
+
+                        <p>
+                            You have control over the financial information
+                            you enter into DueVault. You can manage your
+                            records directly from within the application.
+                        </p>
+
+                        <div class="permission-list">
+                            <div class="permission-item">
+                                <div class="permission-icon">
+                                    <svg viewBox="0 0 24 24" fill="none"
+                                         stroke="currentColor" stroke-width="1.8"
+                                         stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                        <path d="m14 4 6 6-11 11H3v-6L14 4z"/>
+                                        <path d="m12 6 6 6"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Edit or Update Records</h3>
+                                    <p>
+                                        You can edit, update, or remove your
+                                        locally stored financial entries and
+                                        person profiles whenever necessary.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="permission-item">
+                                <div class="permission-icon">
+                                    <svg viewBox="0 0 24 24" fill="none"
+                                         stroke="currentColor" stroke-width="1.8"
+                                         stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                        <path d="M12 3v12m-4-4 4 4 4-4"/>
+                                        <path d="M5 17v3h14v-3"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Export & Share</h3>
+                                    <p>
+                                        You may manually export or share
+                                        receipts, reports, or other available
+                                        records using the sharing options
+                                        provided by the app.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="permission-item">
+                                <div class="permission-icon">
+                                    <svg viewBox="0 0 24 24" fill="none"
+                                         stroke="currentColor" stroke-width="1.8"
+                                         stroke-linecap="round"
+                                         stroke-linejoin="round">
+                                        <path d="M3 6h18"/>
+                                        <path d="M8 6V4h8v2"/>
+                                        <path d="m19 6-1 14H6L5 6"/>
+                                        <path d="M10 11v5m4-5v5"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3>Permanently Delete Local Data</h3>
+                                    <p>
+                                        You can remove locally stored app data
+                                        by clearing DueVault's app storage
+                                        through Android settings or by
+                                        uninstalling the application.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-box">
+                            <p>
+                                <strong>Please note:</strong> Clearing app
+                                storage or uninstalling DueVault removes
+                                app-specific local data from the device.
+                                Manually exported files, shared receipts,
+                                screenshots, and copies stored elsewhere
+                                are not automatically deleted. Android
+                                device-level backup settings may also affect
+                                whether app data is backed up or restored.
+                                You are responsible for managing those
+                                external copies and backup settings.
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- 06. Children's Privacy -->
+                    <section class="policy-card" id="children">
+                        <div class="section-heading">
+                            <div class="section-number">06</div>
+                            <h2>Children's Privacy</h2>
+                        </div>
+
+                        <p>
+                            DueVault is a personal financial management tool
+                            and is not directed at children under the age
+                            of 13. We do not knowingly collect personal
+                            information from children under 13.
+                        </p>
+
+                        <p>
+                            If you believe that a child has provided personal
+                            information through the application, please
+                            contact us. We will review the concern and take
+                            appropriate steps.
+                        </p>
+                    </section>
+
+                    <!-- 07. Policy Changes -->
+                    <section class="policy-card" id="changes">
+                        <div class="section-heading">
+                            <div class="section-number">07</div>
+                            <h2>Changes to This Privacy Policy</h2>
+                        </div>
+
+                        <p>
+                            We may update this Privacy Policy from time to
+                            time to reflect changes in the application's
+                            features, functionality, legal requirements,
+                            or privacy practices.
+                        </p>
+
+                        <p>
+                            When we make changes, we will update the
+                            Effective Date displayed at the top of this
+                            page. We encourage you to review this policy
+                            periodically to stay informed about how
+                            DueVault protects your privacy.
+                        </p>
+
+                        <p>
+                            Your continued use of DueVault after an updated
+                            policy becomes available means that you
+                            acknowledge the revised policy.
+                        </p>
+                    </section>
+
+                    <!-- 08. Contact -->
+                    <section class="policy-card" id="contact">
+                        <div class="section-heading">
+                            <div class="section-number">08</div>
+                            <h2>Contact Us</h2>
+                        </div>
+
+                        <p>
+                            We value your trust. If you have questions,
+                            concerns, or requests regarding this Privacy
+                            Policy or the way DueVault handles information,
+                            please contact our support team.
+                        </p>
+
+                        <div class="contact-box">
+                            <div class="contact-label">Email Support</div>
+
+                            <a
+                                class="contact-email"
+                                href="mailto:support@duevault.app"
+                            >
+                                support@duevault.app
+                            </a>
+                        </div>
+
+                        <p style="margin-top: 17px;">
+                            We will make reasonable efforts to review
+                            and respond to privacy-related inquiries.
+                        </p>
+                    </section>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>
+                <div class="footer-brand">Due<span>Vault</span></div>
+                <p class="footer-copy">
+                    © 2026 DueVault. All rights reserved.
+                </p>
+            </div>
+
+            <div class="footer-right">
+                Built with privacy in mind.<br>
+                Questions?
+                <a href="mailto:theunknownsquad999@gmail.com">Contact Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (() => {
+            const root = document.documentElement;
+            const toggle = document.getElementById("themeToggle");
+            const icon = document.getElementById("themeIcon");
+            const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+            const sunIcon = `
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3
+                         11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42
+                         m11.3-11.3 1.42-1.42"/>
+            `;
+
+            const moonIcon = `
+                <path d="M20.8 13.1A8.5 8.5 0 0 1 10.9 3.2
+                         8.6 8.6 0 1 0 20.8 13.1Z"/>
+            `;
+
+            function applyTheme(theme) {
+                root.setAttribute("data-theme", theme);
+
+                const isDark = theme === "dark";
+
+                icon.innerHTML = isDark ? sunIcon : moonIcon;
+
+                toggle.setAttribute("aria-pressed", String(!isDark));
+                toggle.setAttribute(
+                    "aria-label",
+                    isDark ? "Switch to light mode" : "Switch to dark mode"
+                );
+
+                metaTheme.setAttribute(
+                    "content",
+                    isDark ? "#0B1120" : "#F4F7FB"
+                );
+            }
+
+            function getInitialTheme() {
+                try {
+                    const savedTheme = localStorage.getItem("duevault-theme");
+
+                    if (savedTheme === "dark" || savedTheme === "light") {
+                        return savedTheme;
+                    }
+                } catch (error) {
+                    // Continue using the system preference.
+                }
+
+                return window.matchMedia &&
+                    window.matchMedia("(prefers-color-scheme: light)").matches
+                    ? "light"
+                    : "dark";
+            }
+
+            applyTheme(getInitialTheme());
+
+            toggle.addEventListener("click", () => {
+                const currentTheme = root.getAttribute("data-theme");
+                const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+                applyTheme(newTheme);
+
+                try {
+                    localStorage.setItem("duevault-theme", newTheme);
+                } catch (error) {
+                    // Theme switching still works for the current page.
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
